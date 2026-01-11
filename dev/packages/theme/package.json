@@ -1,5 +1,5 @@
 {
-  "name": "@faust/theme",
+  "name": "@internal/theme",
   "private": true,
   "version": "0.0.0",
   "type": "module",

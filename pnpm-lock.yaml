@@ -221,7 +221,7 @@ importers:
       '@faust/llm-utils':
         specifier: 'workspace:'
         version: link:../../packages/llm-utils
-      '@faust/theme':
+      '@internal/theme':
         specifier: 'workspace:'
         version: link:../../packages/theme
       '@mantine/charts':
@@ -694,7 +694,7 @@ importers:
 
   dev/templates/apps/react:
     dependencies:
-      '@faust/theme':
+      '@internal/theme':
         specifier: 'workspace:'
         version: link:../../../packages/theme
       '@mantine/code-highlight':
@@ -830,7 +830,7 @@ importers:
 
   dev/templates/apps/react-router:
     dependencies:
-      '@faust/theme':
+      '@internal/theme':
         specifier: 'workspace:'
         version: link:../../../packages/theme
       '@mantine/code-highlight':
@@ -1037,7 +1037,7 @@ importers:
       '@faust/eslint-config':
         specifier: 'workspace:'
         version: link:../../../packages/eslint-config
-      '@faust/theme':
+      '@internal/theme':
         specifier: 'workspace:'
         version: link:../../../packages/theme
       '@storybook/addon-themes':

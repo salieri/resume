@@ -4,5 +4,5 @@ Exports a [Mantine theme object](https://mantine.dev/theming/theme-object/) to b
 
 ## Usage
 ```ts
-import { theme } from '@faust/theme';
+import { theme } from '@internal/theme';
 ```

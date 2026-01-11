@@ -1,7 +1,7 @@
 import '@mantine/core/styles.css';
 import '@mantine/charts/styles.css';
 
-import { cssVarResolver, theme } from '@faust/theme';
+import { cssVarResolver, theme } from '@internal/theme';
 import {
   ColorSchemeScript, DirectionProvider,
   mantineHtmlProps,

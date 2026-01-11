@@ -26,7 +26,7 @@
     "vitest:watch": "vitest"
   },
   "dependencies": {
-    "@faust/theme": "workspace:",
+    "@internal/theme": "workspace:",
     "@mantine/code-highlight": "catalog:",
     "@mantine/core": "catalog:",
     "@mantine/dropzone": "catalog:",

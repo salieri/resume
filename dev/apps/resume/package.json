@@ -31,7 +31,7 @@
   },
   "dependencies": {
     "@faust/llm-utils": "workspace:",
-    "@faust/theme": "workspace:",
+    "@internal/theme": "workspace:",
     "@mantine/code-highlight": "catalog:",
     "@mantine/core": "catalog:",
     "@mantine/charts": "catalog:",

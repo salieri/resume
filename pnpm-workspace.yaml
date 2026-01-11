@@ -1,4 +1,5 @@
 packages:
+  - dev/packages/@faust/*
   - dev/packages/*
   - dev/templates/*/*
   - dev/workers/*

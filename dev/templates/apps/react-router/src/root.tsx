@@ -1,6 +1,6 @@
 import '@mantine/core/styles.css';
 
-import { theme } from '@faust/theme';
+import { theme } from '@internal/theme';
 import { ColorSchemeScript, mantineHtmlProps, MantineProvider } from '@mantine/core';
 import {
   isRouteErrorResponse,

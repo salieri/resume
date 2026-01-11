@@ -1,4 +1,4 @@
-import { theme } from '@faust/theme';
+import { theme } from '@internal/theme';
 import { MantineProvider } from '@mantine/core';
 import { render as testingLibraryRender } from '@testing-library/react';
 
