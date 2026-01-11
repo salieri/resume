@@ -220,7 +220,7 @@ importers:
     dependencies:
       '@faust/llm-utils':
         specifier: 'workspace:'
-        version: link:../../packages/llm-utils
+        version: link:../../packages/@faust/llm-utils
       '@internal/theme':
         specifier: 'workspace:'
         version: link:../../packages/theme
@@ -299,10 +299,10 @@ importers:
     devDependencies:
       '@faust/eslint-config':
         specifier: 'workspace:'
-        version: link:../../packages/eslint-config
+        version: link:../../packages/@faust/eslint-config
       '@faust/logger':
         specifier: 'workspace:'
-        version: link:../../packages/logger
+        version: link:../../packages/@faust/logger
       '@openrouter/sdk':
         specifier: 'catalog:'
         version: 0.3.10
@@ -418,7 +418,7 @@ importers:
         specifier: 'catalog:'
         version: 4.0.16(@types/node@24.10.3)(jiti@2.6.1)(jsdom@27.3.0(postcss@8.5.6))(sass-embedded@1.96.0)(sass@1.96.0)(sugarss@5.0.1(postcss@8.5.6))(tsx@4.21.0)(yaml@2.8.2)
 
-  dev/packages/eslint-config:
+  dev/packages/@faust/eslint-config:
     dependencies:
       '@eslint-react/eslint-plugin':
         specifier: ^2.3.0
@@ -487,7 +487,7 @@ importers:
         specifier: ^8.45.0
         version: 8.49.0(eslint@9.39.2(jiti@2.6.1))(typescript@5.9.3)
 
-  dev/packages/llm-utils:
+  dev/packages/@faust/llm-utils:
     dependencies:
       '@openai/codex':
         specifier: 'catalog:'
@@ -536,7 +536,7 @@ importers:
         specifier: 'catalog:'
         version: 4.0.16(@types/node@24.10.3)(jiti@2.6.1)(jsdom@27.3.0(postcss@8.5.6))(sass-embedded@1.96.0)(sass@1.96.0)(sugarss@5.0.1(postcss@8.5.6))(tsx@4.21.0)(yaml@2.8.2)
 
-  dev/packages/logger:
+  dev/packages/@faust/logger:
     dependencies:
       lodash:
         specifier: 'catalog:'
@@ -573,7 +573,7 @@ importers:
         specifier: 'catalog:'
         version: 4.0.16(@types/node@24.10.3)(jiti@2.6.1)(jsdom@27.3.0(postcss@8.5.6))(sass-embedded@1.96.0)(sass@1.96.0)(sugarss@5.0.1(postcss@8.5.6))(tsx@4.21.0)(yaml@2.8.2)
 
-  dev/packages/release-scripts:
+  dev/packages/@faust/release-scripts:
     dependencies:
       '@faust/llm-utils':
         specifier: 'workspace:'
@@ -636,7 +636,7 @@ importers:
     devDependencies:
       '@faust/eslint-config':
         specifier: 'workspace:'
-        version: link:../eslint-config
+        version: link:../@faust/eslint-config
       '@testing-library/jest-dom':
         specifier: 'catalog:'
         version: 6.9.1
@@ -739,7 +739,7 @@ importers:
     devDependencies:
       '@faust/eslint-config':
         specifier: 'workspace:'
-        version: link:../../../packages/eslint-config
+        version: link:../../../packages/@faust/eslint-config
       '@storybook/addon-themes':
         specifier: 'catalog:'
         version: 10.1.8(storybook@10.1.10(@testing-library/dom@10.4.1)(prettier@3.7.4)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))
@@ -887,7 +887,7 @@ importers:
     devDependencies:
       '@faust/eslint-config':
         specifier: 'workspace:'
-        version: link:../../../packages/eslint-config
+        version: link:../../../packages/@faust/eslint-config
       '@storybook/addon-themes':
         specifier: 'catalog:'
         version: 10.1.8(storybook@10.1.10(@testing-library/dom@10.4.1)(prettier@3.7.4)(react-dom@19.2.3(react@19.2.3))(react@19.2.3))
@@ -990,7 +990,7 @@ importers:
     devDependencies:
       '@faust/eslint-config':
         specifier: 'workspace:'
-        version: link:../../../packages/eslint-config
+        version: link:../../../packages/@faust/eslint-config
       '@types/lodash':
         specifier: 'catalog:'
         version: 4.17.21
@@ -1036,7 +1036,7 @@ importers:
     devDependencies:
       '@faust/eslint-config':
         specifier: 'workspace:'
-        version: link:../../../packages/eslint-config
+        version: link:../../../packages/@faust/eslint-config
       '@internal/theme':
         specifier: 'workspace:'
         version: link:../../../packages/theme

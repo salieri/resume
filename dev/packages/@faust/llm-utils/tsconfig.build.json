@@ -1,5 +1,5 @@
 {
-  "extends": "../../config/typescript/tsconfig.build.json",
+  "extends": "../../../config/typescript/tsconfig.build.json",
   "exclude": [
     "src/**/*.test.ts",
     "src/**/*.spec.ts",
